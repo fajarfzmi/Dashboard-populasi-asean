@@ -1,7 +1,7 @@
 
 async function loadDashboard() {
     try {
-        const response = await fetch("data/population.json");
+        const response = await fetch("./population.json"); 
 
         if (!response.ok) {
             throw new Error("Dataset gagal dimuat.");
