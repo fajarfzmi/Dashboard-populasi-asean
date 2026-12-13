@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Populasi Asia Tenggara</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>Dashboard Populasi Asia Tenggara</h1>
+            <p>Visualisasi Data Kependudukan Negara Asia Tenggara</p>
+        </div>
+        <span class="year" id="dataYear">2024</span>
+    </header>
+
+    <main class="container">
+
+        <section class="summary">
+            <div class="summary-card">
+                <p>Total Populasi</p>
+                <h2 id="totalPopulation">-</h2>
+            </div>
+
+            <div class="summary-card">
+                <p>Jumlah Negara</p>
+                <h2 id="totalCountries">-</h2>
+            </div>
+
+            <div class="summary-card">
+                <p>Populasi Tertinggi</p>
+                <h2 id="highestCountry">-</h2>
+            </div>
+        </section>
+
+        <section class="chart-grid">
+
+            <div class="chart-card">
+                <h3>Populasi Setiap Negara</h3>
+                <canvas id="barChart"></canvas>
+            </div>
+
+            <div class="chart-card">
+                <h3>Tren Pertumbuhan Populasi</h3>
+                <canvas id="lineChart"></canvas>
+            </div>
+
+            <div class="chart-card full-width">
+                <h3>Proporsi Populasi Negara</h3>
+                <canvas id="pieChart"></canvas>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Dashboard Visualisasi Data | Tugas 14_2311102192 </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html> 
